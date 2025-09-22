@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Día de las Flores Amarillas</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Quicksand:wght@500&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #fff8dc, #fff3b0, #f9e79f);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      font-family: 'Quicksand', sans-serif;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 3em;
+      color: #d4a017;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+      margin: 0 0 20px 0;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    p {
+      font-size: 1.2em;
+      color: #5a4634;
+      margin-bottom: 40px;
+      animation: fadeIn 3s ease-in-out;
+    }
+
+    a {
+      text-decoration: none;
+      background: #f4d03f;
+      color: #5a4634;
+      padding: 15px 30px;
+      border-radius: 30px;
+      font-weight: bold;
+      font-size: 1.2em;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      transition: all 0.3s ease-in-out;
+      animation: bounce 2s infinite;
+      display: inline-block;
+    }
+
+    a:hover {
+      background: #f1c40f;
+      transform: scale(1.1);
+      color: white;
+    }
+
+    /* Animación de pétalos cayendo */
+    .petal {
+      position: absolute;
+      top: -10%;
+      font-size: 1.5em;
+      color: #f1c40f;
+      opacity: 0.9;
+      animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(0) rotate(0deg); }
+      100% { transform: translateY(110vh) rotate(360deg); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    /* 📱 Responsividad para móviles */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2em;
+      }
+      p {
+        font-size: 1em;
+        margin: 0 15px 30px 15px;
+      }
+      a {
+        font-size: 1em;
+        padding: 12px 25px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 1.7em;
+      }
+      p {
+        font-size: 0.9em;
+      }
+      a {
+        font-size: 0.9em;
+        padding: 10px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Feliz día de las flores amarillas mi Bubucita</h1>
+  <p>Un detalle especial para iluminar tu día mi amor💛</p>
+  <a href="index6.html">Ver mi sorpresa</a>
+
+  <!-- pétalos en pantalla -->
+  <div class="petal" style="left:10%; animation-duration:6s;">🌼</div>
+  <div class="petal" style="left:30%; animation-duration:8s;">💛</div>
+  <div class="petal" style="left:50%; animation-duration:5s;">🌼</div>
+  <div class="petal" style="left:70%; animation-duration:7s;">💛</div>
+  <div class="petal" style="left:90%; animation-duration:6s;">🌼</div>
+</body>
+</html>
